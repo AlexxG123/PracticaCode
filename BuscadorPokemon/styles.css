@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    background-color: #f2b705; /* Fondo mostaza amarillo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+}
+
+/* Barra de búsqueda */
+.search-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-wrapper input {
+    flex: 1;
+    background-color: #0a0a0a;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 14px 16px;
+    color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-wrapper input::placeholder {
+    color: #888;
+}
+
+.search-wrapper input:focus {
+    border-color: #555;
+}
+
+.search-wrapper button {
+    background-color: #0b132a;
+    color: #ffffff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 1rem;
+}
+
+.search-wrapper button:hover {
+    background-color: #1a2744;
+}
+
+/* Contenedor del Pokémon */
+#resultado {
+    background-color: #131313;
+    border-radius: 8px;
+    padding: 30px;
+    border: 1px solid #262626;
+}
+
+/* Tarjeta */
+.poke-card {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    color: #ffffff;
+}
+
+/* Caja de la Imagen (fondo marrón detrás del Pokémon) */
+.poke-card .img-box {
+    width: 160px;
+    height: 160px;
+    background-color: #332a1b;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.poke-card .img-box img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+
+/* Columna derecha de información */
+.poke-card .info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.poke-card .info h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Badges de Tipos */
+.poke-card .types {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.poke-card .types span {
+    padding: 5px 14px;
+    border-radius: 20px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Colores de tipos de Pokémon */
+.tipo-fire { background-color: #EE8130; }
+.tipo-flying { background-color: #A98FF3; }
+.tipo-water { background-color: #6390F0; }
+.tipo-grass { background-color: #7AC74C; }
+.tipo-electric { background-color: #F7D02C; }
+.tipo-psychic { background-color: #F95587; }
+.tipo-ice { background-color: #96D9D6; }
+.tipo-dragon { background-color: #6F35FC; }
+.tipo-dark { background-color: #705746; }
+.tipo-fairy { background-color: #D685AD; }
+.tipo-normal { background-color: #A8A77A; }
+.tipo-fighting { background-color: #C22E28; }
+.tipo-poison { background-color: #A33EA1; }
+.tipo-ground { background-color: #E2BF65; }
+.tipo-rock { background-color: #B6A136; }
+.tipo-bug { background-color: #A6B91A; }
+.tipo-ghost { background-color: #735797; }
+.tipo-steel { background-color: #B7B7CE; }
+
+/* Grid de Estadísticas */
+.poke-card .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    color: #b0b0b0;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+.poke-card .stats-grid strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Mensajes de carga y error */
+#resultado p {
+    color: #fff;
+    text-align: center;
+    font-size: 1.1rem;
+}
+#resultado p.error {
+    color: #ff6b6b;
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+    .poke-card {
+        flex-direction: column;
+        align-items: center;
+    }
+    .poke-card .img-box {
+        width: 120px;
+        height: 120px;
+    }
+    .search-wrapper {
+        flex-direction: column;
+    }
+    .search-wrapper button {
+        width: 100%;
+    }
+}

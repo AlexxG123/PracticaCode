@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Promedio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Calculadora de Promedio</h1>
+
+        <!-- Formulario de entrada: Tu JS usa el ID 'form-materia' -->
+        <div class="form-wrapper">
+            <form id="form-materia" class="input-group">
+                <input type="text" name="nombre" placeholder="Materia" required>
+                <input type="number" name="nota" placeholder="Nota" step="0.1" min="0" max="20" required>
+                <input type="number" name="peso" placeholder="Peso" step="1" min="0" max="100" required>
+                <button type="submit" id="agregar-btn">
+                    <span class="plus">+</span> Agregar
+                </button>
+            </form>
+            <!-- Espacio para mostrar error de suma de pesos -->
+            <div id="error-msg" class="error-message" style="display: none;"></div>
+        </div>
+
+        <!-- Tabla de materias -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Materia</th>
+                        <th>Nota</th>
+                        <th>Peso</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Tu JS insertará las filas aquí -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Sección de resultados: Tu JS usa el ID 'resultado' -->
+        <div id="resultado" class="result-card">
+            <div class="result-info">
+                <p class="label">PROMEDIO PONDERADO</p>
+                <p class="score" id="promedio-numero">0.00</p>
+            </div>
+            <div class="result-status" id="estado-texto">
+                <span class="status-icon">✓</span> 
+                <span id="estado-label">APROBADO</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Tu código JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>

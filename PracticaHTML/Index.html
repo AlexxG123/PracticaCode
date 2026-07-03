@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Alets | Portafolio Profesional</title>
+  </head>
+  <body>
+    <!-- Header y Navegación -->
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html">
+            <span class="logo-text">Alets</span>
+            <span class="logo-dot">.</span>
+          </a>
+        </div>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link active">
+                <i class="fas fa-home"></i>
+                Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="SobreMi.html" class="nav-link">
+                <i class="fas fa-user"></i>
+                Sobre mí
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#proyectos" class="nav-link">
+                <i class="fas fa-briefcase"></i>
+                Proyectos
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="Contacto.html" class="nav-link">
+                <i class="fas fa-envelope"></i>
+                Contacto
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+      <!-- Sección Hero -->
+      <section class="hero-section" id="inicio">
+        <div class="hero-container">
+          <div class="hero-content">
+            <p class="hero-greeting">👋 ¡Hola! Soy</p>
+            <h1 class="hero-title">Alets Papoy</h1>
+            <h2 class="hero-subtitle">
+              Desarrollador Web &
+              <span class="highlight">Diseñador UX/UI</span>
+            </h2>
+            <p class="hero-description">
+              Creo experiencias digitales elegantes y funcionales que
+              transforman ideas en soluciones innovadoras. Especializado en
+              desarrollo frontend y diseño de interfaces.
+            </p>
+            <div class="hero-cta">
+              <a href="SobreMi.html" class="btn btn-primary">
+                <i class="fas fa-user"></i>
+                Conóceme más
+              </a>
+              <a href="#proyectos" class="btn btn-outline">
+                <i class="fas fa-eye"></i>
+                Ver proyectos
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <span class="stat-number">8+</span>
+                <span class="stat-label">Años de experiencia</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Proyectos completados</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">Clientes satisfechos</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="image-wrapper">
+              <img src="img/kitler.jpg" alt="Alets Papoy - Desarrollador Web" />
+              <div class="image-decoration"></div>
+            </div>
+            <div class="floating-card">
+              <i class="fas fa-code"></i>
+              <span>Frontend Developer</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span>Descubre más</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+      </section>
+
+      <!-- Sección de Servicios -->
+      <section class="services-section" id="servicios">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Servicios</h2>
+            <p class="section-subtitle">Lo que puedo hacer por ti</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <h3 class="service-title">Desarrollo Web</h3>
+              <p class="service-description">
+                Sitios web modernos, rápidos y responsivos utilizando las
+                últimas tecnologías y mejores prácticas.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h3 class="service-title">Diseño UI/UX</h3>
+              <p class="service-description">
+                Interfaces intuitivas y atractivas que mejoran la experiencia
+                del usuario y la conversión.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h3 class="service-title">Apps Responsivas</h3>
+              <p class="service-description">
+                Aplicaciones web progresivas que funcionan perfectamente en
+                cualquier dispositivo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Proyectos Recientes -->
+      <section class="projects-section" id="proyectos">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Proyectos Recientes</h2>
+            <p class="section-subtitle">Algunos trabajos destacados</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+                  alt="Proyecto E-commerce"
+                />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                    Ver proyecto
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">E-commerce Moderno</h3>
+                <p class="project-category">Desarrollo Web</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop"
+                  alt="Proyecto App Móvil"
+                />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                    Ver proyecto
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">App de Gestión</h3>
+                <p class="project-category">Aplicación Web</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&h=400&fit=crop"
+                  alt="Proyecto Dashboard"
+                />
+                <div class="project-overlay">
+                  <a href="#" class="project-link">
+                    <i class="fas fa-external-link-alt"></i>
+                    Ver proyecto
+                  </a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Dashboard Analytics</h3>
+                <p class="project-category">UI/UX Design</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Contacto -->
+      <section class="contact-section" id="contacto">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Hablemos de tu proyecto</p>
+          </div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <p>alets@email.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h4>Teléfono</h4>
+                  <p>+34 612 345 678</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Ubicación</h4>
+                  <p>Madrid, España</p>
+                </div>
+              </div>
+            </div>
+            <form class="contact-form">
+              <div class="form-group">
+                <input type="text" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Tu email" required />
+              </div>
+              <div class="form-group">
+                <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                Enviar mensaje
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Alets<span class="logo-dot">.</span></h3>
+            <p>Creando experiencias digitales únicas</p>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Alets. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Menú móvil
+      const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+      const navList = document.querySelector(".nav-list");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenuBtn.classList.toggle("active");
+        navList.classList.toggle("active");
+      });
+
+      // Cerrar menú al hacer click en un enlace
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenuBtn.classList.remove("active");
+          navList.classList.remove("active");
+        });
+      });
+
+      // Cambiar estilo del header al hacer scroll
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 50) {
+          header.classList.add("header-scrolled");
+        } else {
+          header.classList.remove("header-scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>

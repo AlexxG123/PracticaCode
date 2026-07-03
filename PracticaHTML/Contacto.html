@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Alets | Contacto</title>
+  </head>
+  <body>
+    <!-- Header y Navegación -->
+    <header class="header">
+      <div class="header-container">
+        <div class="logo">
+          <a href="index.html">
+            <span class="logo-text">Alets</span>
+            <span class="logo-dot">.</span>
+          </a>
+        </div>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">
+                <i class="fas fa-home"></i>
+                Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="SobreMi.html" class="nav-link">
+                <i class="fas fa-user"></i>
+                Sobre mí
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="contacto.html" class="nav-link active">
+                <i class="fas fa-envelope"></i>
+                Contacto
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+      <!-- Hero Contacto -->
+      <section class="contact-hero">
+        <div class="contact-hero-container">
+          <h1 class="contact-hero-title">Contacto</h1>
+          <p class="contact-hero-subtitle">
+            Estoy aquí para ayudarte. Cuéntame sobre tu proyecto o idea.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sección de Contacto -->
+      <section class="contact-full-section">
+        <div class="section-container">
+          <div class="contact-grid">
+            <!-- Información de Contacto -->
+            <div class="contact-details">
+              <h2 class="contact-heading">Información de Contacto</h2>
+              <p class="contact-intro">
+                No dudes en contactarme a través de cualquiera de estos medios.
+                Responderé lo antes posible, generalmente en menos de 24 horas.
+              </p>
+
+              <div class="contact-methods">
+                <div class="method-item">
+                  <div class="method-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div class="method-content">
+                    <h4>Email</h4>
+                    <a href="mailto:alets@email.com">alets@email.com</a>
+                    <span class="method-note">Respuesta en 24h</span>
+                  </div>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div class="method-content">
+                    <h4>Teléfono</h4>
+                    <a href="tel:+34612345678">+34 612 345 678</a>
+                    <span class="method-note">Lun - Vie, 9:00 - 18:00</span>
+                  </div>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div class="method-content">
+                    <h4>Ubicación</h4>
+                    <p>Madrid, España</p>
+                    <span class="method-note"
+                      >Disponible para trabajo remoto</span
+                    >
+                  </div>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon">
+                    <i class="fas fa-clock"></i>
+                  </div>
+                  <div class="method-content">
+                    <h4>Horario</h4>
+                    <p>Lunes a Viernes</p>
+                    <span class="method-note">9:00 AM - 6:00 PM</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Redes Sociales -->
+              <div class="contact-social">
+                <h3>Sígueme en redes</h3>
+                <div class="social-links">
+                  <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Formulario de Contacto -->
+            <div class="contact-form-wrapper">
+              <h2 class="contact-heading">Envíame un Mensaje</h2>
+              <p class="contact-intro">
+                Completa el formulario y me pondré en contacto contigo pronto.
+              </p>
+
+              <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <div class="input-wrapper">
+                      <i class="fas fa-user"></i>
+                      <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Tu nombre completo"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Email *</label>
+                    <div class="input-wrapper">
+                      <i class="fas fa-envelope"></i>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="tu@email.com"
+                        required
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="asunto">Asunto *</label>
+                  <div class="input-wrapper">
+                    <i class="fas fa-heading"></i>
+                    <input
+                      type="text"
+                      id="asunto"
+                      name="asunto"
+                      placeholder="¿Sobre qué quieres hablar?"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="tipo">Tipo de Consulta</label>
+                  <div class="input-wrapper">
+                    <i class="fas fa-tag"></i>
+                    <select id="tipo" name="tipo">
+                      <option value="">Selecciona una opción</option>
+                      <option value="proyecto">Proyecto Web</option>
+                      <option value="diseno">Diseño UI/UX</option>
+                      <option value="consultoria">Consultoría</option>
+                      <option value="colaboracion">Colaboración</option>
+                      <option value="otro">Otro</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="mensaje">Mensaje *</label>
+                  <div class="input-wrapper">
+                    <i class="fas fa-comment"></i>
+                    <textarea
+                      id="mensaje"
+                      name="mensaje"
+                      placeholder="Describe tu proyecto o consulta..."
+                      rows="6"
+                      required
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-group form-checkbox">
+                  <label class="checkbox-label">
+                    <input type="checkbox" name="privacidad" required />
+                    <span class="checkmark"></span>
+                    Acepto la <a href="#">política de privacidad</a> y el
+                    tratamiento de mis datos *
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn-submit">
+                  <i class="fas fa-paper-plane"></i>
+                  Enviar Mensaje
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mapa / Ubicación -->
+      <section class="location-section">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Mi Ubicación</h2>
+            <p class="section-subtitle">
+              Trabajo desde Madrid, disponible para proyectos internacionales
+            </p>
+          </div>
+          <div class="map-wrapper">
+            <div class="map-placeholder">
+              <div class="map-content">
+                <i class="fas fa-map-pin"></i>
+                <h3>Madrid, España</h3>
+                <p>
+                  Disponible para trabajo remoto y reuniones presenciales en la
+                  zona centro
+                </p>
+                <a
+                  href="https://maps.google.com/?q=Madrid,España"
+                  target="_blank"
+                  class="btn btn-outline-light"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Ver en Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Rápido -->
+      <section class="faq-section">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <p class="section-subtitle">Respuestas a dudas comunes</p>
+          </div>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <div class="faq-question">
+                <i class="fas fa-question-circle"></i>
+                <h4>¿Cuál es el tiempo de respuesta?</h4>
+              </div>
+              <p class="faq-answer">
+                Normalmente respondo en menos de 24 horas durante días
+                laborables.
+              </p>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <i class="fas fa-question-circle"></i>
+                <h4>¿Trabajas con clientes internacionales?</h4>
+              </div>
+              <p class="faq-answer">
+                ¡Sí! Tengo experiencia trabajando con clientes de todo el mundo
+                de forma remota.
+              </p>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <i class="fas fa-question-circle"></i>
+                <h4>¿Ofreces consultoría gratuita?</h4>
+              </div>
+              <p class="faq-answer">
+                Ofrezco una primera consulta gratuita de 30 minutos para
+                entender tu proyecto.
+              </p>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <i class="fas fa-question-circle"></i>
+                <h4>¿Cómo es el proceso de trabajo?</h4>
+              </div>
+              <p class="faq-answer">
+                Analizo tus necesidades, propongo una solución, desarrollo y
+                hago seguimiento post-entrega.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Alets<span class="logo-dot">.</span></h3>
+            <p>Creando experiencias digitales únicas</p>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Alets. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Menú móvil
+      const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+      const navList = document.querySelector(".nav-list");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenuBtn.classList.toggle("active");
+        navList.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenuBtn.classList.remove("active");
+          navList.classList.remove("active");
+        });
+      });
+
+      // Cambiar estilo del header al hacer scroll
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 50) {
+          header.classList.add("header-scrolled");
+        } else {
+          header.classList.remove("header-scrolled");
+        }
+      });
+
+      // Validación y envío del formulario
+      const contactForm = document.getElementById("contactForm");
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        // Simulación de envío
+        const submitBtn = contactForm.querySelector(".btn-submit");
+        const originalText = submitBtn.innerHTML;
+
+        submitBtn.innerHTML =
+          '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+          submitBtn.innerHTML =
+            '<i class="fas fa-check"></i> ¡Mensaje Enviado!';
+          submitBtn.style.background = "#27ae60";
+
+          setTimeout(() => {
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            submitBtn.style.background = "";
+            contactForm.reset();
+          }, 3000);
+        }, 1500);
+      });
+    </script>
+  </body>
+</html>
